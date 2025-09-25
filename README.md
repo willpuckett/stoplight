@@ -17,10 +17,9 @@ when working with blinds and knobs.
 ![rear pcb view](.images/stoplight_bottom.jpg)
 
 Commercial stepsticks have sense resistors that are not properly sized for
-'smaller' motors to take advantage of TMC2209's features, including
-stallguard.
+'smaller' motors, making it more difficult to take advantage of TMC2209's features, including stallguard.
 
-> StopLight brings stall sensing to commodity/low cost, high torque motors.
+> StopLight brings reliable stall sensing to commodity/low cost, high torque motors.
 
 Stoplight seeks to remedy these issues, while also providing software selectable
 voltage control and temperature measurement in a package that works well with
@@ -29,8 +28,8 @@ HomeAssistant/ESPHome.
 ### Todo 
 
 - [ ] TVS Protection
-- [ ] Change C14 to same as C18 (BOM Consolidation)
-- [ ] Consider removing DIAG and just using UART events instead
+- [x] Change C14 to same as C18 (BOM Consolidation)
+- [x] Consider removing DIAG and just using UART events instead
 - [ ] Consider reconneacting fan port
 - [ ] Address DS18B20U reading high 
 - [ ] Test fit in mini blind housing
@@ -51,7 +50,7 @@ Use the [production files](jlcpcb/production_files/) to upload to jlc. Or first 
 
 You'll need to swap the motor wires to a JST XH 4 pin housing. In addition to
 removing the red cable, you also **must** perform the
-[bipolar mod](https://ardufocus.com/howto/28byj-48-bipolar-hw-mod/) on your
+[bipolar mod](https://www.youtube.com/watch?v=uYFj4MXcXCE) on your
 steppers.
 
 ## Example HomeAssistant Config

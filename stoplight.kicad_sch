@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "112363da-8464-4900-9061-d3e2be057d53")
 	(paper "A4")
 	(title_block
@@ -12,8 +12,12 @@
 	)
 	(lib_symbols
 		(symbol "CSR0805FK1R00_1"
-			(pin_numbers hide)
-			(pin_names hide)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -118,10 +122,13 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -195,45 +202,9 @@
 				)
 			)
 			(symbol "Conn_01x04_Socket_1_1"
-				(arc
-					(start 0 -4.572)
-					(mid -0.5058 -5.08)
-					(end 0 -5.588)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -2.032)
-					(mid -0.5058 -2.54)
-					(end 0 -3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
+						(xy -1.27 2.54) (xy -0.508 2.54)
 					)
 					(stroke
 						(width 0.1524)
@@ -257,7 +228,19 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -268,21 +251,45 @@
 					)
 				)
 				(arc
-					(start 0 0.508)
-					(mid -0.5058 0)
-					(end 0 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 3.048)
+					(start 0 2.032)
 					(mid -0.5058 2.54)
-					(end 0 2.032)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -364,11 +371,16 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:C_Small"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.254) hide)
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -438,10 +450,10 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -450,10 +462,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -499,11 +511,16 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:R_Small"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.254) hide)
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -621,204 +638,17 @@
 					)
 				)
 			)
-		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim yes)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Bridged"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 1.016)
-					(mid -1.2656 0)
-					(end -0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 -1.016)
-					(mid 1.2656 0)
-					(end 0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
+			(embedded_fonts no)
 		)
 		(symbol "power:+3V3"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -890,7 +720,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -902,7 +732,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -933,12 +763,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:+5V"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1010,7 +845,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -1022,7 +857,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1053,12 +888,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1149,12 +989,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:VMEM"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1226,7 +1071,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -1238,7 +1083,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1269,10 +1114,15 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:CSR0805FK1R00"
-			(pin_numbers hide)
-			(pin_names hide)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1377,6 +1227,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:DOZ30P03"
 			(exclude_from_sim no)
@@ -1530,60 +1381,6 @@
 					)
 				)
 				(pin unspecified line
-					(at 7.62 -3.81 180)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -1.27 180)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 1.27 180)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
 					(at 7.62 6.35 180)
 					(length 2.54)
 					(name "D"
@@ -1619,7 +1416,62 @@
 						)
 					)
 				)
+				(pin unspecified line
+					(at 7.62 1.27 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -1.27 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -3.81 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:DS18B20U"
 			(exclude_from_sim no)
@@ -1773,34 +1625,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 8.89 -3.81 180)
+					(at 8.89 3.81 180)
 					(length 2.54)
-					(name "NC"
+					(name "VDD"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 8.89 -1.27 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1827,16 +1661,34 @@
 					)
 				)
 				(pin unspecified line
-					(at 8.89 3.81 180)
+					(at 8.89 -1.27 180)
 					(length 2.54)
-					(name "VDD"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "8"
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -3.81 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1845,6 +1697,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:HUSB238_002DD"
 			(exclude_from_sim no)
@@ -1944,42 +1797,6 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "GATE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
 					(at -10.16 2.54 0)
 					(length 2.54)
 					(name "D+"
@@ -2052,16 +1869,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -5.08 180)
+					(at 0 -10.16 90)
 					(length 2.54)
-					(name "SDA"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "6"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2070,16 +1887,34 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -2.54 180)
+					(at 10.16 5.08 180)
 					(length 2.54)
-					(name "SCL"
+					(name "GATE"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "7"
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "ISET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2106,16 +1941,34 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 2.54 180)
+					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "ISET"
+					(name "SCL"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "9"
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2124,6 +1977,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:MDA4020-100M"
 			(exclude_from_sim no)
@@ -2183,9 +2037,9 @@
 			)
 			(symbol "MDA4020-100M_0_1"
 				(arc
-					(start -2.03 0.01)
+					(start -4.06 -0.01)
 					(mid -3.055 1.013)
-					(end -4.06 -0.01)
+					(end -2.03 0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -2195,9 +2049,9 @@
 					)
 				)
 				(arc
-					(start 0 0.01)
+					(start -2.03 -0.01)
 					(mid -1.025 1.013)
-					(end -2.03 -0.01)
+					(end 0 0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -2207,9 +2061,9 @@
 					)
 				)
 				(arc
-					(start 2.03 0.01)
+					(start 0 -0.01)
 					(mid 1.005 1.013)
-					(end 0 -0.01)
+					(end 2.03 0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -2219,9 +2073,9 @@
 					)
 				)
 				(arc
-					(start 4.06 0.01)
+					(start 2.03 -0.01)
 					(mid 3.035 1.013)
-					(end 2.03 -0.01)
+					(end 4.06 0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -2267,6 +2121,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:MF254V-11-07-0743"
 			(exclude_from_sim no)
@@ -2474,6 +2329,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:TMC2209-LA-T"
 			(exclude_from_sim no)
@@ -2573,186 +2429,6 @@
 					)
 				)
 				(pin unspecified line
-					(at -16.51 -6.35 0)
-					(length 2.54)
-					(name "MS2_AD1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -16.51 -8.89 0)
-					(length 2.54)
-					(name "DIAG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -16.51 -11.43 0)
-					(length 2.54)
-					(name "INDEX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -16.51 -13.97 0)
-					(length 2.54)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -16.51 -16.51 0)
-					(length 2.54)
-					(name "PDN_UART"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -16.51 180)
-					(length 2.54)
-					(name "VCC_IO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -13.97 180)
-					(length 2.54)
-					(name "STEP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -11.43 180)
-					(length 2.54)
-					(name "VREF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -8.89 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -6.35 180)
-					(length 2.54)
-					(name "DIR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
 					(at -16.51 13.97 0)
 					(length 2.54)
 					(name "ENN"
@@ -2763,186 +2439,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -3.81 180)
-					(length 2.54)
-					(name "STDBY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 -1.27 180)
-					(length 2.54)
-					(name "OA2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 1.27 180)
-					(length 2.54)
-					(name "VS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 3.81 180)
-					(length 2.54)
-					(name "BRA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 6.35 180)
-					(length 2.54)
-					(name "OA1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 8.89 180)
-					(length 2.54)
-					(name "UNUSED"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 11.43 180)
-					(length 2.54)
-					(name "OB1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 13.97 180)
-					(length 2.54)
-					(name "BRB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 16.51 16.51 180)
-					(length 2.54)
-					(name "VS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 21.59 270)
-					(length 2.54)
-					(name "EP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3076,7 +2572,368 @@
 						)
 					)
 				)
+				(pin unspecified line
+					(at -16.51 -6.35 0)
+					(length 2.54)
+					(name "MS2_AD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -16.51 -8.89 0)
+					(length 2.54)
+					(name "DIAG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -16.51 -11.43 0)
+					(length 2.54)
+					(name "INDEX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -16.51 -13.97 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -16.51 -16.51 0)
+					(length 2.54)
+					(name "PDN_UART"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 21.59 270)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 16.51 180)
+					(length 2.54)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 13.97 180)
+					(length 2.54)
+					(name "BRB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 11.43 180)
+					(length 2.54)
+					(name "OB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 8.89 180)
+					(length 2.54)
+					(name "UNUSED"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 6.35 180)
+					(length 2.54)
+					(name "OA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 3.81 180)
+					(length 2.54)
+					(name "BRA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 1.27 180)
+					(length 2.54)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -1.27 180)
+					(length 2.54)
+					(name "OA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -3.81 180)
+					(length 2.54)
+					(name "STDBY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -6.35 180)
+					(length 2.54)
+					(name "DIR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -8.89 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -11.43 180)
+					(length 2.54)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -13.97 180)
+					(length 2.54)
+					(name "STEP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 16.51 -16.51 180)
+					(length 2.54)
+					(name "VCC_IO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:TPS54202DDCR"
 			(exclude_from_sim no)
@@ -3212,16 +3069,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 12.7 -2.54 180)
+					(at 12.7 2.54 180)
 					(length 2.54)
-					(name "FB"
+					(name "BOOT"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "4"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3248,16 +3105,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 12.7 2.54 180)
+					(at 12.7 -2.54 180)
 					(length 2.54)
-					(name "BOOT"
+					(name "FB"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "6"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3266,6 +3123,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:TYPE-C6P(073)"
 			(exclude_from_sim no)
@@ -3347,25 +3205,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name "EH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -7.62 0)
+					(at -12.7 5.08 0)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -3374,7 +3214,25 @@
 							)
 						)
 					)
-					(number "A12"
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3401,42 +3259,6 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -5.08 0)
-					(length 5.08)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 5.08 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
 					(at -12.7 -2.54 0)
 					(length 5.08)
 					(name "CC2"
@@ -3455,7 +3277,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 2.54 0)
+					(at -12.7 -5.08 0)
 					(length 5.08)
 					(name "VBUS"
 						(effects
@@ -3464,7 +3286,43 @@
 							)
 						)
 					)
-					(number "B9"
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 -7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "EH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3473,6 +3331,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "stoplight:XL-1005UGC"
 			(exclude_from_sim no)
@@ -3533,38 +3392,26 @@
 			(symbol "XL-1005UGC_0_1"
 				(polyline
 					(pts
-						(xy -1.27 0) (xy -2.54 0)
+						(xy -4.06 3.3) (xy -3.05 2.79) (xy -3.56 2.29) (xy -4.06 3.3)
 					)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 				(polyline
 					(pts
-						(xy -1.27 1.78) (xy -1.27 -1.78)
+						(xy -3.05 4.32) (xy -2.03 3.81) (xy -2.54 3.3) (xy -3.05 4.32)
 					)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
+						(type background)
 					)
 				)
 				(polyline
@@ -3593,26 +3440,26 @@
 				)
 				(polyline
 					(pts
-						(xy -4.06 3.3) (xy -3.05 2.79) (xy -3.56 2.29) (xy -4.06 3.3)
+						(xy -1.27 1.78) (xy -1.27 -1.78)
 					)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
 					(pts
-						(xy -3.05 4.32) (xy -2.03 3.81) (xy -2.54 3.3) (xy -3.05 4.32)
+						(xy -1.27 0) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
@@ -3625,6 +3472,18 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin unspecified line
@@ -3664,7 +3523,180 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
+	)
+	(text "Strapping Pins\nGPIO2\nGPIO8\nGPIO9 DEFAULT PULL-UP"
+		(exclude_from_sim no)
+		(at 213.36 31.496 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "04159c5b-f346-4a1e-a51e-7c785de58d60")
+	)
+	(text "Xiao"
+		(exclude_from_sim no)
+		(at 238.252 30.988 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "11282367-333c-487c-b8fc-e9216ad187ba")
+	)
+	(text "TMC2209"
+		(exclude_from_sim no)
+		(at 153.416 73.914 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "17e4a240-911e-4bae-a7b9-a2d09503e5c9")
+	)
+	(text "I removed the UVLO adjustment. \nIt didn't seem to make sense at lower \nvoltages since the default is 4.2v rising, 3.7v falling\n"
+		(exclude_from_sim no)
+		(at 54.864 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "30123856-de4a-43e6-9841-e1010d37e6a9")
+	)
+	(text "STANDBY input. Pull up to disable driver internal supply regulator.\nThis will bring the driver into a low power dissipation state.\n100kOhm pulldown. (may be left unconnected)\nHint: Also shut down VREF voltage and ENN to 0V during standby.\nConsider wiring this to extend stepper life?"
+		(exclude_from_sim no)
+		(at 150.368 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5723e768-971c-4981-97a8-530520ef99c4")
+	)
+	(text "low esr type"
+		(exclude_from_sim no)
+		(at 175.26 81.534 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70074044-a582-4bb4-b386-d9bad4cb97ca")
+	)
+	(text "To monitor internal step pulse execution, program the INDEX output to provide step pulses\n(GCONF.index_step). It toggles upon each step. Use a timer input on your CPU to count pulses.\nAlternatively, regularly poll MSCNT to grasp steps done in the previous polling interval. It wraps around\nfrom 1023 to 0."
+		(exclude_from_sim no)
+		(at 151.384 59.944 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7661a3fc-4ca3-4366-90d2-5660b84614db")
+	)
+	(text "RVSET  \nkΩ   V\n0    5\n6.04 9\n10   12\n14   15\n17.8 18\nOpen 20"
+		(exclude_from_sim no)
+		(at 69.088 80.772 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77e536a3-5a77-49fb-99d5-737900cec443")
+	)
+	(text "StopLight"
+		(exclude_from_sim no)
+		(at 150.368 24.384 0)
+		(effects
+			(font
+				(size 7.62 7.62)
+			)
+		)
+		(uuid "7c8588ee-619e-4114-998b-6d7538abdc93")
+	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 241.3 131.826 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "958ee13f-6a16-46d6-b462-5f020133e979")
+	)
+	(text "Fan"
+		(exclude_from_sim no)
+		(at 366.776 96.774 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "a54b4369-d4a1-423c-ad22-002c9b2d709a")
+	)
+	(text "RISET\nkΩ   A\n0    1.25\n4.53 1.5\n7.5  1.75\n10.5 2\n13.7 2.25\n16.5 2.5\n19.6 2.75\n22.6 3\nOpen 3.25"
+		(exclude_from_sim no)
+		(at 80.01 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aaf02076-4ce4-4d25-a745-44546b11b7db")
+	)
+	(text "This mode allows replacing all control lines like ENN, DIAG, INDEX, MS1, MS2, \nand analog current setting VREF by a single interface line. This way, only \nthree signals are required for full control: STEP, DIR and PDN_UART. \nEven motion without external STEP pulses is provided by an internal programmable \nstep pulse generator: Just set the desired motor velocity."
+		(exclude_from_sim no)
+		(at 155.956 149.606 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b7aadbe9-6c0f-4998-b6a1-42e0e9cf8c16")
+	)
+	(text "Temperature"
+		(exclude_from_sim no)
+		(at 243.078 90.424 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "d1e77d95-850d-45c1-99dc-b03f6abf356d")
+	)
+	(text "HUSB 238"
+		(exclude_from_sim no)
+		(at 51.054 22.352 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "da3c30d3-d288-4c44-9592-f5eece715b85")
+	)
+	(text "BUCK"
+		(exclude_from_sim no)
+		(at 54.356 101.346 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "e1ae80c1-c68f-4719-9f31-b3bca30d6d48")
+	)
+	(text "ESP32C3\nGPIO2			5V\nGPIO3			GND\nGPIO4			3V3\nGPIO5	   MOSI GPIO10\nGPIO6 SDA   MISO GPIO9\nGPIO7 SCL	SCK	GPIO8\nGPIO21 TX	RX	GPIO20"
+		(exclude_from_sim no)
+		(at 261.874 33.274 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ff06704e-e895-4e3f-8d7d-50bb5bdb8c97")
 	)
 	(junction
 		(at 33.02 143.51)
@@ -3949,6 +3981,10 @@
 	(no_connect
 		(at 255.27 110.49)
 		(uuid "42c82639-ddb1-4a7d-bd7b-5dbd07e924c1")
+	)
+	(no_connect
+		(at 229.87 59.69)
+		(uuid "477c560e-7d71-45e0-8852-8c943821b236")
 	)
 	(no_connect
 		(at 134.62 111.76)
@@ -5142,178 +5178,6 @@
 		)
 		(uuid "fee4d6ce-3765-45b7-a9d3-c7a46626199c")
 	)
-	(text "Strapping Pins\nGPIO2\nGPIO8\nGPIO9 DEFAULT PULL-UP"
-		(exclude_from_sim no)
-		(at 213.36 31.496 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "04159c5b-f346-4a1e-a51e-7c785de58d60")
-	)
-	(text "Xiao"
-		(exclude_from_sim no)
-		(at 238.252 30.988 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "11282367-333c-487c-b8fc-e9216ad187ba")
-	)
-	(text "TMC2209"
-		(exclude_from_sim no)
-		(at 153.416 73.914 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "17e4a240-911e-4bae-a7b9-a2d09503e5c9")
-	)
-	(text "I removed the UVLO adjustment. \nIt didn't seem to make sense at lower \nvoltages since the default is 4.2v rising, 3.7v falling\n"
-		(exclude_from_sim no)
-		(at 54.864 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "30123856-de4a-43e6-9841-e1010d37e6a9")
-	)
-	(text "STANDBY input. Pull up to disable driver internal supply regulator.\nThis will bring the driver into a low power dissipation state.\n100kOhm pulldown. (may be left unconnected)\nHint: Also shut down VREF voltage and ENN to 0V during standby.\nConsider wiring this to extend stepper life?"
-		(exclude_from_sim no)
-		(at 150.368 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "5723e768-971c-4981-97a8-530520ef99c4")
-	)
-	(text "low esr type"
-		(exclude_from_sim no)
-		(at 175.26 81.534 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "70074044-a582-4bb4-b386-d9bad4cb97ca")
-	)
-	(text "To monitor internal step pulse execution, program the INDEX output to provide step pulses\n(GCONF.index_step). It toggles upon each step. Use a timer input on your CPU to count pulses.\nAlternatively, regularly poll MSCNT to grasp steps done in the previous polling interval. It wraps around\nfrom 1023 to 0."
-		(exclude_from_sim no)
-		(at 151.384 59.944 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7661a3fc-4ca3-4366-90d2-5660b84614db")
-	)
-	(text "RVSET  \nkΩ   V\n0    5\n6.04 9\n10   12\n14   15\n17.8 18\nOpen 20"
-		(exclude_from_sim no)
-		(at 69.088 80.772 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "77e536a3-5a77-49fb-99d5-737900cec443")
-	)
-	(text "StopLight"
-		(exclude_from_sim no)
-		(at 150.368 24.384 0)
-		(effects
-			(font
-				(size 7.62 7.62)
-			)
-		)
-		(uuid "7c8588ee-619e-4114-998b-6d7538abdc93")
-	)
-	(text "LED"
-		(exclude_from_sim no)
-		(at 241.3 131.826 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "958ee13f-6a16-46d6-b462-5f020133e979")
-	)
-	(text "Fan"
-		(exclude_from_sim no)
-		(at 366.776 96.774 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "a54b4369-d4a1-423c-ad22-002c9b2d709a")
-	)
-	(text "RISET\nkΩ   A\n0    1.25\n4.53 1.5\n7.5  1.75\n10.5 2\n13.7 2.25\n16.5 2.5\n19.6 2.75\n22.6 3\nOpen 3.25"
-		(exclude_from_sim no)
-		(at 80.01 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aaf02076-4ce4-4d25-a745-44546b11b7db")
-	)
-	(text "This mode allows replacing all control lines like ENN, DIAG, INDEX, MS1, MS2, \nand analog current setting VREF by a single interface line. This way, only \nthree signals are required for full control: STEP, DIR and PDN_UART. \nEven motion without external STEP pulses is provided by an internal programmable \nstep pulse generator: Just set the desired motor velocity."
-		(exclude_from_sim no)
-		(at 155.956 149.606 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b7aadbe9-6c0f-4998-b6a1-42e0e9cf8c16")
-	)
-	(text "Temperature"
-		(exclude_from_sim no)
-		(at 243.078 90.424 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "d1e77d95-850d-45c1-99dc-b03f6abf356d")
-	)
-	(text "HUSB 238"
-		(exclude_from_sim no)
-		(at 51.054 22.352 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "da3c30d3-d288-4c44-9592-f5eece715b85")
-	)
-	(text "BUCK"
-		(exclude_from_sim no)
-		(at 54.356 101.346 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "e1ae80c1-c68f-4719-9f31-b3bca30d6d48")
-	)
-	(text "ESP32C3\nGPIO2			5V\nGPIO3			GND\nGPIO4			3V3\nGPIO5	   MOSI GPIO10\nGPIO6 SDA   MISO GPIO9\nGPIO7 SCL	SCK	GPIO8\nGPIO21 TX	RX	GPIO20"
-		(exclude_from_sim no)
-		(at 261.874 33.274 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ff06704e-e895-4e3f-8d7d-50bb5bdb8c97")
-	)
 	(label "SDA"
 		(at 229.87 64.77 180)
 		(effects
@@ -5365,14 +5229,14 @@
 		(uuid "306e0500-16a6-4700-92a9-dcdbd32db62c")
 	)
 	(label "1-WIRE"
-		(at 254 62.23 0)
+		(at 229.87 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "30e1ac19-810a-4654-bc7a-f871413e7f1b")
+		(uuid "3173d003-2b73-4c56-9d81-5f0d24419c30")
 	)
 	(label "SDA"
 		(at 76.2 68.58 0)
@@ -5413,16 +5277,6 @@
 			(justify left bottom)
 		)
 		(uuid "4e47b95a-d429-4d10-9986-cda81447e11e")
-	)
-	(label "DIAG"
-		(at 229.87 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4ec373fb-79b5-4908-8d60-4bc1f2a50a2e")
 	)
 	(label "LED"
 		(at 229.87 54.61 180)
@@ -5524,6 +5378,16 @@
 		)
 		(uuid "b351e6f4-1978-4ed3-a10b-01edb90945cb")
 	)
+	(label "LED"
+		(at 231.14 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c015ad79-69b0-4841-abc2-02c19d703aa1")
+	)
 	(label "B1"
 		(at 167.64 101.6 0)
 		(effects
@@ -5535,14 +5399,14 @@
 		(uuid "c4dc3ea9-bb30-4349-b2cf-ede80571d1ef")
 	)
 	(label "INDEX"
-		(at 229.87 57.15 180)
+		(at 254 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "c57bbeaa-efcb-416f-b2e9-a2740ef2383a")
+		(uuid "cb50a091-5b35-43dc-859a-265f7217786d")
 	)
 	(label "A2"
 		(at 120.65 76.2 180)
@@ -9301,73 +9165,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 223.52 149.86 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92db81d8-01bc-48c4-ba87-98c37a1547db")
-		(property "Reference" "#PWR024"
-			(at 227.33 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 219.71 149.8599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 223.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 223.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "566566a2-11e9-49d8-aea6-09812ae648b4")
-		)
-		(instances
-			(project "stoplight"
-				(path "/112363da-8464-4900-9061-d3e2be057d53"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "stoplight:TPS54202DDCR")
 		(at 57.15 135.89 0)
 		(mirror x)
@@ -10246,6 +10043,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 181.61 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cc862aeb-6657-40ef-9454-835083c63ea8")
+		(property "Reference" "C18"
+			(at 185.674 98.806 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uF/50V"
+			(at 187.96 101.092 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 181.61 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 181.61 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 181.61 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C90540"
+			(at 11.43 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "df35352f-72e9-4168-8b11-db4969b0e00c")
+		)
+		(pin "1"
+			(uuid "5c47ccf5-2776-4899-bfa3-a679a8229c42")
+		)
+		(instances
+			(project "stoplight"
+				(path "/112363da-8464-4900-9061-d3e2be057d53"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
 		(at 365.76 111.76 0)
 		(unit 1)
@@ -10526,154 +10399,6 @@
 			(project "stoplight"
 				(path "/112363da-8464-4900-9061-d3e2be057d53"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 181.61 100.33 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d42ee0c4-27de-428d-8d99-568408dfc1d9")
-		(property "Reference" "C18"
-			(at 184.15 101.5938 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 184.15 99.0538 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 181.61 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 181.61 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 181.61 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C6119901"
-			(at 181.61 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "7f2fd9d9-f066-4593-b2af-e18816b23b23")
-		)
-		(pin "1"
-			(uuid "94b7cae0-21ea-471b-a009-8701ba2d6f0b")
-		)
-		(instances
-			(project "stoplight"
-				(path "/112363da-8464-4900-9061-d3e2be057d53"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 227.33 149.86 0)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "d75d9467-def0-402c-b7f9-bb9ad1c01495")
-		(property "Reference" "JP1"
-			(at 227.33 147.066 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 227.33 152.654 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Jumper:Solder_Jumper_Tight"
-			(at 227.33 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 227.33 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 227.33 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "9a81047b-1d36-4b33-b8fd-9a5396d88232")
-		)
-		(pin "1"
-			(uuid "9d8c66db-3989-4b44-bce3-517afd336ed0")
-		)
-		(instances
-			(project ""
-				(path "/112363da-8464-4900-9061-d3e2be057d53"
-					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -11500,4 +11225,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
