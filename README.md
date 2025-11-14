@@ -30,15 +30,16 @@ HomeAssistant/ESPHome.
 - [ ] TVS Protection
 - [x] Change C14 to same as C18 (BOM Consolidation)
 - [x] Consider removing DIAG and just using UART events instead
-- [ ] Consider reconneacting fan port
-- [ ] Address DS18B20U reading high 
+- [ ] Consider reconnecting fan port
+- [x] Address DS18B20U reading high 
 - [ ] Test fit in mini blind housing
-- [ ] Dim LED brightness
+- [x] Dim LED brightness
 - [x] Test StallGuard tuning
   - ✅ works very well at 12v+
   - ⚠️ 9v is untested 
   - 🚦 5v is more finicky
 - [x] Add esphome sample yaml's
+- [ ] Rewrite as Matter accessory
 
 ## Homing
 

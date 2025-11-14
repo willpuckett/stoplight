@@ -1,0 +1,406 @@
+# INFO ESPHome 2025.10.4
+# INFO Reading configuration /config/esphome/heater_c6.yaml...
+# WARNING GPIO15 is a strapping PIN and should only be used for I/O with care.
+# Attaching external pullup/down resistors to strapping pins can cause unexpected failures.
+# See https://esphome.io/guides/faq.html#why-am-i-getting-a-warning-about-strapping-pins
+substitutions:
+  name: heaterc6
+  friendly_name: Wall Heater c6
+  board: seeed_xiao_esp32c6
+esphome:
+  name: heaterc6
+  friendly_name: Wall Heater c6
+  on_boot:
+    - then:
+        - tmc2209.configure:
+            direction: cw
+            microsteps: 1
+            interpolation: true
+            enable_spreadcycle: false
+            tcool_threshold: 0
+            tpwm_threshold: 0
+        - tmc2209.stallguard:
+            threshold: 23
+        - tmc2209.currents:
+            standstill_mode: freewheeling
+            run_current: 0.1375
+            hold_current: 0.0
+        - button.press:
+            id: probe_low
+      priority: 600.0
+  min_version: 2025.10.4
+  build_path: build/heaterc6
+  platformio_options: {}
+  includes: []
+  libraries: []
+  name_add_mac_suffix: false
+  debug_scheduler: false
+  areas: []
+  devices: []
+esp32:
+  board: seeed_xiao_esp32c6
+  framework:
+    type: esp-idf
+    version: 5.4.2
+    sdkconfig_options: {}
+    log_level: ERROR
+    advanced:
+      compiler_optimization: SIZE
+      enable_lwip_assert: true
+      ignore_efuse_custom_mac: false
+      enable_lwip_mdns_queries: true
+      enable_lwip_bridge_interface: false
+      enable_lwip_tcpip_core_locking: true
+      enable_lwip_check_thread_safety: true
+    components: []
+    platform_version: https://github.com/pioarduino/platform-espressif32/releases/download/54.03.21-2/platform-espressif32.zip
+    source: pioarduino/framework-espidf@https://github.com/pioarduino/esp-idf/releases/download/v5.4.2/esp-idf-v5.4.2.zip
+  flash_size: 4MB
+  variant: ESP32C6
+  cpu_frequency: 160MHZ
+wifi:
+  fast_connect: true
+  domain: .local
+  reboot_timeout: 15min
+  power_save_mode: LIGHT
+  enable_btm: false
+  enable_rrm: false
+  passive_scan: false
+  enable_on_boot: true
+logger:
+  baud_rate: 115200
+  tx_buffer_size: 512
+  deassert_rts_dtr: false
+  task_log_buffer_size: 768
+  hardware_uart: USB_SERIAL_JTAG
+  level: DEBUG
+  logs: {}
+  runtime_tag_levels: false
+api:
+  encryption:
+    key: !secret api_encryption_key
+  port: 6053
+  password: ''
+  reboot_timeout: 15min
+  batch_delay: 100ms
+  custom_services: false
+  homeassistant_services: false
+  homeassistant_states: false
+  listen_backlog: 4
+  max_connections: 8
+  max_send_queue: 8
+ota:
+  - platform: esphome
+    password: !secret ota_password
+    version: 2
+    port: 3232
+external_components:
+  - source:
+      url: https://github.com/slimcdk/esphome-custom-components.git
+      type: git
+    components:
+      - tmc2209_hub
+      - tmc2209
+      - stepper
+    refresh: 1d
+  - source:
+      url: https://github.com/esphome/esphome.git
+      ref: pull/6693/head
+      type: git
+    components:
+      - husb238
+    refresh: 1d
+globals:
+  - id: steps
+    type: int
+    restore_value: true
+    initial_value: '1000'
+i2c:
+  - sda: 22
+    scl: 23
+    frequency: 800000.0
+    sda_pullup_enabled: true
+    scl_pullup_enabled: true
+    scan: true
+uart:
+  - tx_pin:
+      number: 16
+      mode:
+        output: true
+        input: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+    rx_pin:
+      number: 17
+      mode:
+        input: true
+        output: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+    baud_rate: 500000
+    rx_buffer_size: 256
+    rx_timeout: 2
+    stop_bits: 1
+    data_bits: 8
+    parity: NONE
+one_wire:
+  - platform: gpio
+    pin:
+      number: 18
+      mode:
+        output: true
+        input: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+husb238:
+  id: husb_01
+  update_interval: 1s
+  address: 0x08
+stepper:
+  - platform: tmc2209
+    id: driver
+    max_speed: 480.0
+    acceleration: 1000.0
+    deceleration: 1000.0
+    index_pin:
+      number: 1
+      mode:
+        input: true
+        output: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+    diag_pin:
+      number: 2
+      mode:
+        input: true
+        output: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+    rsense: 1.0
+    on_stall:
+      - then:
+          - stepper.stop:
+              id: driver
+          - logger.log:
+              format: Endstop Detected 🍍
+              args: []
+              tag: main
+              level: DEBUG
+    address: 0x00
+    analog_current_scale: false
+    clock_frequency: 12000000.0
+    config_dump_include_registers: false
+script:
+  - id: move_stepper
+    mode: restart
+    parameters:
+      homing: bool
+      target: int
+    then:
+      - lambda: !lambda |-
+          id(husb_01)->command_request_voltage(20);
+      - tmc2209.configure:
+          tcool_threshold: !lambda |-
+            return homing ? 104 : 0;
+      - stepper.set_speed:
+          id: driver
+          speed: !lambda |-
+            return homing ? 480 : 80;
+      - delay: 1s
+      - stepper.set_target:
+          id: driver
+          target: !lambda |-
+            return target;
+      - wait_until:
+          condition:
+            lambda: !lambda |-
+              return id(driver)->has_reached_target();
+      - logger.log:
+          format: Moved to %d steps
+          args:
+            - !lambda |-
+              id(driver)->current_position
+          tag: main
+          level: DEBUG
+      - tmc2209.disable:
+          id: driver
+          restore_toff: true
+      - lambda: !lambda |-
+          id(husb_01)->command_request_voltage(5);
+button:
+  - platform: template
+    name: Probe Low
+    id: probe_low
+    on_press:
+      - then:
+          - climate.control:
+              id: pid_climate
+              mode: 'OFF'
+          - script.execute:
+              id: move_stepper
+              homing: true
+              target: -9999999
+          - script.wait:
+              id: move_stepper
+          - stepper.report_position:
+              id: driver
+              position: 0
+          - logger.log:
+              format: Probed to %d steps
+              args:
+                - !lambda |-
+                  id(driver)->current_position
+              tag: main
+              level: DEBUG
+    disabled_by_default: false
+  - platform: template
+    name: Probe High
+    id: probe_high
+    on_press:
+      - then:
+          - climate.control:
+              id: pid_climate
+              mode: 'OFF'
+          - script.execute:
+              id: move_stepper
+              homing: true
+              target: 9999999
+          - script.wait:
+              id: move_stepper
+          - globals.set:
+              id: steps
+              value: !lambda |-
+                return id(driver)->current_position;
+    disabled_by_default: false
+  - platform: template
+    name: PID Climate Autotune
+    on_press:
+      - then:
+          - climate.pid.autotune:
+              id: pid_climate
+              negative_output: -1.0
+              positive_output: 1.0
+              noiseband: 0.25
+    disabled_by_default: false
+sensor:
+  - platform: husb238
+    voltage:
+      name: Contracted Voltage
+      disabled_by_default: false
+      force_update: false
+      unit_of_measurement: V
+      accuracy_decimals: 0
+      device_class: voltage
+      state_class: measurement
+  - platform: template
+    name: Steps
+    id: steps_display
+    icon: mdi:shoe-print
+    accuracy_decimals: 0
+    lambda: !lambda |-
+      return id(steps);
+    disabled_by_default: false
+    force_update: false
+    update_interval: 60s
+  - platform: dallas_temp
+    id: ds_temp
+    filters:
+      - lambda: !lambda |-
+          return x - 5.1;
+    disabled_by_default: false
+    force_update: false
+    unit_of_measurement: °C
+    accuracy_decimals: 1
+    device_class: temperature
+    state_class: measurement
+    resolution: 12
+    update_interval: 60s
+    name: ds_temp
+    internal: true
+  - platform: pid
+    name: PID Climate Heat
+    id: heat_float
+    type: HEAT
+    filters:
+      - round_to_multiple_of:
+          multiple: 10.0
+      - delta:
+          value: 9.0
+          type: absolute
+    on_value:
+      - then:
+          - script.execute:
+              id: move_stepper
+              homing: false
+              target: !lambda |-
+                return static_cast<int>(id(steps) * (x / 100));
+    disabled_by_default: false
+    force_update: false
+    unit_of_measurement: '%'
+    icon: mdi:gauge
+    accuracy_decimals: 1
+    state_class: measurement
+output:
+  - platform: ledc
+    pin:
+      number: 15
+      mode:
+        output: true
+        input: false
+        open_drain: false
+        pullup: false
+        pulldown: false
+      inverted: false
+      ignore_pin_validation_error: false
+      ignore_strapping_warning: false
+      drive_strength: 20.0
+    inverted: true
+    id: heater_output
+    zero_means_zero: false
+    frequency: 1000.0
+climate:
+  - platform: pid
+    name: PID Climate Controller
+    id: pid_climate
+    sensor: ds_temp
+    default_target_temperature: 21.0
+    heat_output: heater_output
+    control_parameters:
+      kp: 4.0
+      ki: 0.4
+      kd: 0.5
+      output_averaging_samples: 5
+      derivative_averaging_samples: 5
+      starting_integral_term: 0.0
+      min_integral: -1.0
+      max_integral: 1.0
+    disabled_by_default: false
+    visual: {}
+binary_sensor: []
+text_sensor: []
+tmc2209_hub: []
