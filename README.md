@@ -8,6 +8,8 @@
 - 1 Ω Sense Resistors (tuned for small motors)
 - HUSB238 PD Controller for dynamic Voltage Control
 - On-board temperature sensing
+- Made for ESPHome
+- Matter Accessory via rs-matter
 
 Stoplight is a Xiao shield for operating small stepper motors. It is designed
 specifically for 28-BYJ48, although it _may_ work with other small (0.225 RMS Amps or less) steppers as
@@ -23,7 +25,9 @@ Commercial stepsticks have sense resistors that are not properly sized for
 
 Stoplight seeks to remedy these issues, while also providing software selectable
 voltage control and temperature measurement in a package that works well with
-HomeAssistant/ESPHome.
+HomeAssistant/ESPHome. 
+
+For those not using HomeAssistant, StopLight can be used as a Matter accesory in your Apple/Google/WhatEver home. 
 
 ### Todo 
 
@@ -56,8 +60,8 @@ steppers.
 
 ## Example HomeAssistant Config
 
-The build sometimes fails, but can usually be completed by repeatedly pressing
-'Retry', or switching to 'arduino' framework.
+~~The build sometimes fails, but can usually be completed by repeatedly pressing
+'Retry', or switching to 'arduino' framework.~~ If your ESPHome builds are failing, you may need to allocate more RAM, especially if you're running in a VM.
 
 ### Tuning
 
@@ -937,7 +941,7 @@ switch:
 
 ## Schematic
 
-![schematic](.images/stoplight.svg)
+![schematic](.images/schematic.svg)
 
 ## Reference
 

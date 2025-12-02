@@ -3526,9 +3526,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Strapping Pins\nGPIO2\nGPIO8\nGPIO9 DEFAULT PULL-UP"
+	(text "esp32c6 Strapping Pins\nGPIO8\nGPIO9\nGPIO15 (led)"
 		(exclude_from_sim no)
-		(at 213.36 31.496 0)
+		(at 214.884 41.656 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3556,6 +3556,16 @@
 		)
 		(uuid "17e4a240-911e-4bae-a7b9-a2d09503e5c9")
 	)
+	(text "esp32c3 Strapping Pins\nGPIO2\nGPIO8\nGPIO9 DEFAULT PULL-UP"
+		(exclude_from_sim no)
+		(at 214.122 21.336 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "18e01030-e33e-4219-8f13-38654d89de0f")
+	)
 	(text "I removed the UVLO adjustment. \nIt didn't seem to make sense at lower \nvoltages since the default is 4.2v rising, 3.7v falling\n"
 		(exclude_from_sim no)
 		(at 54.864 115.57 0)
@@ -3575,6 +3585,16 @@
 			)
 		)
 		(uuid "5723e768-971c-4981-97a8-530520ef99c4")
+	)
+	(text "ESP32C6\nGPIO0			5V\nGPIO1			GND\nGPIO2			3V3\nGPIO21	   MOSI GPIO18\nGPIO22 SDA  MISO GPIO20\nGPIO23 SCL	SCK	GPIO19\nGPIO16 TX	RX	GPIO17"
+		(exclude_from_sim no)
+		(at 266.192 41.402 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6f5b18ac-1626-47d8-897e-cf708184f369")
 	)
 	(text "low esr type"
 		(exclude_from_sim no)
@@ -3690,7 +3710,7 @@
 	)
 	(text "ESP32C3\nGPIO2			5V\nGPIO3			GND\nGPIO4			3V3\nGPIO5	   MOSI GPIO10\nGPIO6 SDA   MISO GPIO9\nGPIO7 SCL	SCK	GPIO8\nGPIO21 TX	RX	GPIO20"
 		(exclude_from_sim no)
-		(at 261.874 33.274 0)
+		(at 265.938 22.098 0)
 		(effects
 			(font
 				(size 1.27 1.27)
